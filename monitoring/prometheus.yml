@@ -1,0 +1,18 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: streaming
+    metrics_path: /metrics
+    dns_sd_configs:          # descobre todas as réplicas pelo DNS
+      - names: [streaming]
+        type: A
+        port: 8000
+
+  - job_name: catalogo
+    static_configs:
+      - targets: ["catalogo:8000"]
+
+  - job_name: auth
+    static_configs:
+      - targets: ["auth:8000"]
