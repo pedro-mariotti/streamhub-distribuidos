@@ -1,0 +1,3 @@
+Method,Name,Error,Occurrences,First Seen,Last Seen
+GET,/catalogo/musicas,RemoteDisconnected('Remote end closed connection without response'),1311,2026-12-04T14:53:18Z,2026-12-04T14:55:05Z
+GET,/stream/[id],RemoteDisconnected('Remote end closed connection without response'),2154,2026-12-04T14:53:19Z,2026-12-04T14:55:05Z

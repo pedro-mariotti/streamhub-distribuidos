@@ -1,0 +1,381 @@
+nohup: ignoring input
+ Container streamhub-distribuidos-prometheus-1 Running 
+ Container streamhub-distribuidos-gateway-1 Running 
+ Container streamhub-distribuidos-worker-1 Running 
+ Container streamhub-distribuidos-redis-1 Running 
+ Container streamhub-distribuidos-streaming-1 Running 
+ Container streamhub-distribuidos-postgres-1 Running 
+ Container streamhub-distribuidos-catalogo-1 Running 
+ Container streamhub-distribuidos-rabbitmq-1 Running 
+ Container streamhub-distribuidos-auth-1 Running 
+ Container streamhub-distribuidos-grafana-1 Running 
+ Container streamhub-distribuidos-rabbitmq-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-rabbitmq-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-rabbitmq-1 Healthy 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-rabbitmq-1 Healthy 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+Aguardando o sistema responder...
+=== 15:16:59 | 100 usuários | 1 réplica(s) | repetição 1 ===
+[2026-12-04 15:17:00,124] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:17:00,125] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:17:00,126] codespaces-7c9159/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-12-04 15:17:04,181] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 100} (100 total users)
+[2026-12-04 15:18:59,795] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:18:59,850] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               3898     0(0.00%) |     22       2     578      8 |   32.58        0.00
+GET      /stream/[id]                                                                    6616     0(0.00%) |    178       2    1722     10 |   55.29        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     10514     0(0.00%) |    120       2    1722      9 |   87.87        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                       8     13     20     26     51     88    160    230    530    578    578   3898
+GET      /stream/[id]                                                                           10     20     48    120    830   1100   1300   1500   1700   1700   1700   6616
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              9     17     29     46    600    920   1200   1300   1700   1700   1700  10514
+
+resultados/carga_u100_r1_rep1_stats.csv,87.9,920,0.00
+=== 15:19:14 | 100 usuários | 1 réplica(s) | repetição 2 ===
+[2026-12-04 15:19:15,493] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:19:15,496] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:19:15,499] codespaces-7c9159/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-12-04 15:19:19,507] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 100} (100 total users)
+[2026-12-04 15:21:15,157] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:21:15,209] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               4361     0(0.00%) |      8       2     134      6 |   36.43        0.00
+GET      /stream/[id]                                                                    7295     0(0.00%) |     12       2     174      6 |   60.94        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     11656     0(0.00%) |     10       2     174      6 |   97.37        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                       6      8     10     11     17     24     34     47     85    130    130   4361
+GET      /stream/[id]                                                                            6      9     12     15     27     46     68     87    150    170    170   7295
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              6      9     11     13     23     37     58     78    140    170    170  11656
+
+resultados/carga_u100_r1_rep2_stats.csv,97.4,37,0.00
+=== 15:21:30 | 100 usuários | 1 réplica(s) | repetição 3 ===
+[2026-12-04 15:21:30,926] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:21:30,927] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:21:30,929] codespaces-7c9159/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-12-04 15:21:34,937] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 100} (100 total users)
+[2026-12-04 15:23:30,599] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:23:31,538] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               2965     0(0.00%) |     18       2     729      6 |   24.68        0.00
+GET      /stream/[id]                                                                    5110     0(0.00%) |    713       2    4716     14 |   42.53        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      8075     0(0.00%) |    458       2    4716      8 |   67.20        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                       6      8     11     13     27     56    140    330    690    729    729   2965
+GET      /stream/[id]                                                                           14     91    260    660   3600   4100   4300   4400   4600   4700   4700   5110
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                              8     20     62    140   2700   3800   4200   4300   4600   4700   4700   8075
+
+resultados/carga_u100_r1_rep3_stats.csv,67.2,3800,0.00
+=== 15:23:48 | 500 usuários | 1 réplica(s) | repetição 1 ===
+[2026-12-04 15:23:49,908] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:23:49,910] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:23:49,913] codespaces-7c9159/INFO/locust.runners: Ramping to 500 users at a rate of 20.00 per second
+[2026-12-04 15:24:13,989] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 500} (500 total users)
+[2026-12-04 15:25:49,039] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:25:49,371] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               6299     0(0.00%) |     20       2     332     11 |   52.75        0.00
+GET      /stream/[id]                                                                   10116     0(0.00%) |   3603       2    5000   4000 |   84.72        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     16415     0(0.00%) |   2228       2    5000   3600 |  137.47        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                      11     16     20     24     43     70    100    120    270    330    330   6299
+GET      /stream/[id]                                                                         4000   4100   4200   4300   4500   4600   4800   4900   5000   5000   5000  10116
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           3600   3900   4000   4100   4400   4500   4700   4800   5000   5000   5000  16415
+
+resultados/carga_u500_r1_rep1_stats.csv,137.5,4500,0.00
+=== 15:26:04 | 500 usuários | 1 réplica(s) | repetição 2 ===
+[2026-12-04 15:26:05,113] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:26:05,114] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:26:05,115] codespaces-7c9159/INFO/locust.runners: Ramping to 500 users at a rate of 20.00 per second
+[2026-12-04 15:26:29,202] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 500} (500 total users)
+[2026-12-04 15:28:04,892] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:28:05,348] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               5034     0(0.00%) |     30       2    1031      7 |   41.88        0.00
+GET      /stream/[id]                                                                    8036 3850(47.91%) |   5044       2   10902   3900 |   66.85       32.03
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     13070 3850(29.46%) |   3113       2   10902   2000 |  108.73       32.03
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                       7     12     17     23     58    100    380    580    960   1000   1000   5034
+GET      /stream/[id]                                                                         3900   6300  10000  10000  10000  10000  10000  10000  10902  10902  10902   8036
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           2000   3800   4200   7300  10000  10000  10000  10000  10902  10902  10902  13070
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+3850               GET /stream/[id]: HTTPError('504 Server Error: Gateway Time-out for url: /stream/[id]')             
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+resultados/carga_u500_r1_rep2_stats.csv,108.7,10000,29.46
+=== 15:28:20 | 500 usuários | 1 réplica(s) | repetição 3 ===
+[2026-12-04 15:28:20,995] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:28:20,996] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:28:20,997] codespaces-7c9159/INFO/locust.runners: Ramping to 500 users at a rate of 20.00 per second
+[2026-12-04 15:28:45,032] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 500} (500 total users)
+[2026-12-04 15:30:21,075] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:30:25,423] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               6854     0(0.00%) |    428       2    2952    190 |   55.19        0.00
+GET      /stream/[id]                                                                   10993 10993(100.00%) |   2798    2000   13284   2400 |   88.51       88.51
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                     17847 10993(61.60%) |   1888       2   13284   2000 |  143.70       88.51
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                     190    480    660    760   1200   1700   2200   2500   2900   2952   2952   6854
+GET      /stream/[id]                                                                         2400   2600   2700   2800   3200   3700  12000  12000  13000  13000  13000  10993
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           2000   2300   2500   2600   2900   3300  11000  12000  13000  13000  13000  17847
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+10993              GET /stream/[id]: HTTPError('504 Server Error: Gateway Time-out for url: /stream/[id]')             
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+resultados/carga_u500_r1_rep3_stats.csv,143.7,3300,61.60
+ Container streamhub-distribuidos-gateway-1 Running 
+ Container streamhub-distribuidos-worker-1 Running 
+ Container streamhub-distribuidos-prometheus-1 Running 
+ Container streamhub-distribuidos-redis-1 Running 
+ Container streamhub-distribuidos-rabbitmq-1 Running 
+ Container streamhub-distribuidos-grafana-1 Running 
+ Container streamhub-distribuidos-catalogo-1 Running 
+ Container streamhub-distribuidos-postgres-1 Running 
+ Container streamhub-distribuidos-streaming-1 Running 
+ Container streamhub-distribuidos-auth-1 Running 
+ Container streamhub-distribuidos-streaming-3 Creating 
+ Container streamhub-distribuidos-streaming-2 Creating 
+ Container streamhub-distribuidos-streaming-2 Created 
+ Container streamhub-distribuidos-streaming-3 Created 
+ Container streamhub-distribuidos-rabbitmq-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-rabbitmq-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-rabbitmq-1 Healthy 
+ Container streamhub-distribuidos-streaming-3 Starting 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-rabbitmq-1 Healthy 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-streaming-3 Started 
+ Container streamhub-distribuidos-streaming-2 Starting 
+ Container streamhub-distribuidos-streaming-2 Started 
+Aguardando o sistema responder...
+=== 15:31:21 | 100 usuários | 3 réplica(s) | repetição 1 ===
+[2026-12-04 15:31:28,602] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:31:28,607] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:31:28,626] codespaces-7c9159/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-12-04 15:31:32,747] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 100} (100 total users)
+[2026-12-04 15:33:24,984] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:33:25,973] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               2562     0(0.00%) |    274       2    1130    220 |   21.86        0.00
+GET      /stream/[id]                                                                    4406     0(0.00%) |    787       2    4614    560 |   37.59        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      6968     0(0.00%) |    598       2    4614    400 |   59.44        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                     220    340    420    460    580    660    810    910   1100   1100   1100   2562
+GET      /stream/[id]                                                                          560    830   1000   1200   1800   2400   3100   3400   4400   4600   4600   4406
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            400    590    740    900   1400   2000   2800   3200   4200   4600   4600   6968
+
+resultados/carga_u100_r3_rep1_stats.csv,59.4,2000,0.00
+=== 15:33:43 | 100 usuários | 3 réplica(s) | repetição 2 ===
+[2026-12-04 15:33:45,127] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:33:45,129] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:33:45,131] codespaces-7c9159/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-12-04 15:33:49,230] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 100} (100 total users)
+[2026-12-04 15:35:44,005] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:35:44,266] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               2904     0(0.00%) |    155       7    1107     97 |   24.38        0.00
+GET      /stream/[id]                                                                    4776     0(0.00%) |    705       9    2784    610 |   40.10        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      7680     0(0.00%) |    497       7    2784    350 |   64.48        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                      97    150    210    250    380    470    620    710    980   1100   1100   2904
+GET      /stream/[id]                                                                          610    810    960   1100   1400   1700   2000   2300   2700   2784   2784   4776
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            350    580    740    840   1200   1500   1900   2100   2700   2784   2784   7680
+
+resultados/carga_u100_r3_rep2_stats.csv,64.5,1500,0.00
+=== 15:36:00 | 100 usuários | 3 réplica(s) | repetição 3 ===
+[2026-12-04 15:36:00,661] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:36:00,662] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:36:00,663] codespaces-7c9159/INFO/locust.runners: Ramping to 100 users at a rate of 20.00 per second
+[2026-12-04 15:36:04,829] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 100} (100 total users)
+[2026-12-04 15:38:00,395] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:38:00,777] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               2860     0(0.00%) |    116       3     928     83 |   23.82        0.00
+GET      /stream/[id]                                                                    4862     0(0.00%) |    736       4    4596    560 |   40.49        0.00
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      7722     0(0.00%) |    506       3    4596    240 |   64.31        0.00
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                      83    120    150    170    250    340    460    530    920    928    928   2860
+GET      /stream/[id]                                                                          560    820   1000   1200   1600   2100   2600   3000   4400   4596   4596   4862
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                            240    510    730    870   1400   1800   2400   2700   4300   4596   4596   7722
+
+resultados/carga_u100_r3_rep3_stats.csv,64.3,1800,0.00
+=== 15:38:16 | 500 usuários | 3 réplica(s) | repetição 1 ===
+[2026-12-04 15:38:17,369] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:38:17,370] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:38:17,372] codespaces-7c9159/INFO/locust.runners: Ramping to 500 users at a rate of 20.00 per second
+[2026-12-04 15:38:45,275] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 500} (500 total users)
+[2026-12-04 15:40:17,027] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:40:18,199] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               2366     1(0.04%) |    584       6    3874    290 |   19.63        0.01
+GET      /stream/[id]                                                                    3461  389(11.24%) |  10978       4   30786   7100 |   28.71        3.23
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      5827   390(6.69%) |   6758       4   30786   3400 |   48.34        3.24
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                     290    750    950   1100   1500   1900   2300   3100   3800   3874   3874   2366
+GET      /stream/[id]                                                                         7100   9500  17000  19000  30000  30000  30000  30000  30000  30786  30786   3461
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           3400   6200   7900   9600  20000  30000  30000  30000  30000  30786  30786   5827
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+389                GET /stream/[id]: HTTPError('504 Server Error: Gateway Time-out for url: /stream/[id]')             
+1                  GET /catalogo/musicas: HTTPError('500 Server Error: Internal Server Error for url: /catalogo/musicas')
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+resultados/carga_u500_r3_rep1_stats.csv,48.3,30000,6.69
+=== 15:40:34 | 500 usuários | 3 réplica(s) | repetição 2 ===
+[2026-12-04 15:40:39,240] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:40:39,248] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:40:39,251] codespaces-7c9159/INFO/locust.runners: Ramping to 500 users at a rate of 20.00 per second
+[2026-12-04 15:41:05,659] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 500} (500 total users)
+[2026-12-04 15:42:36,717] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:42:38,381] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               2509     0(0.00%) |    473       6    2481    300 |   21.09        0.00
+GET      /stream/[id]                                                                    3686   291(7.89%) |  10569      11   30776   7100 |   30.98        2.45
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      6195   291(4.70%) |   6480       6   30776   2100 |   52.06        2.45
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                     300    560    730    870   1200   1400   1700   1900   2200   2481   2481   2509
+GET      /stream/[id]                                                                         7100   9700  16000  19000  29000  30000  30000  30000  30776  30776  30776   3686
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           2100   6200   8100   9800  20000  30000  30000  30000  30776  30776  30776   6195
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+291                GET /stream/[id]: HTTPError('504 Server Error: Gateway Time-out for url: /stream/[id]')             
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+resultados/carga_u500_r3_rep2_stats.csv,52.1,30000,4.70
+=== 15:42:54 | 500 usuários | 3 réplica(s) | repetição 3 ===
+[2026-12-04 15:42:59,829] codespaces-7c9159/INFO/locust.main: Starting Locust 2.48.0
+[2026-12-04 15:42:59,832] codespaces-7c9159/INFO/locust.main: Run time limit set to 120 seconds
+[2026-12-04 15:42:59,835] codespaces-7c9159/INFO/locust.runners: Ramping to 500 users at a rate of 20.00 per second
+[2026-12-04 15:43:24,998] codespaces-7c9159/INFO/locust.runners: All users spawned: {"Ouvinte": 500} (500 total users)
+[2026-12-04 15:44:57,600] codespaces-7c9159/INFO/locust.main: --run-time limit reached, shutting down
+[2026-12-04 15:44:59,634] codespaces-7c9159/INFO/locust.main: Shutting down (exit code 0)
+Type     Name                                                                          # reqs      # fails |    Avg     Min     Max    Med |   req/s  failures/s
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+GET      /catalogo/musicas                                                               2538     0(0.00%) |    350       3    2024    220 |   21.23        0.00
+GET      /stream/[id]                                                                    3913   168(4.29%) |  10131       3   30492   8100 |   32.74        1.41
+--------|----------------------------------------------------------------------------|-------|-------------|-------|-------|-------|-------|--------|-----------
+         Aggregated                                                                      6451   168(2.60%) |   6283       3   30492   3000 |   53.97        1.41
+
+Response time percentiles (approximated)
+Type     Name                                                                                  50%    66%    75%    80%    90%    95%    98%    99%  99.9% 99.99%   100% # reqs
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+GET      /catalogo/musicas                                                                     220    410    610    690    840   1000   1300   1400   1900   2000   2000   2538
+GET      /stream/[id]                                                                         8100   9700  16000  18000  20000  30000  30000  30000  30000  30000  30000   3913
+--------|--------------------------------------------------------------------------------|--------|------|------|------|------|------|------|------|------|------|------|------
+         Aggregated                                                                           3000   7400   9100   9800  19000  25000  30000  30000  30000  30000  30000   6451
+
+Error report
+# occurrences      Error                                                                                               
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+168                GET /stream/[id]: HTTPError('504 Server Error: Gateway Time-out for url: /stream/[id]')             
+------------------|---------------------------------------------------------------------------------------------------------------------------------------------
+
+resultados/carga_u500_r3_rep3_stats.csv,54.0,25000,2.60
+ Container streamhub-distribuidos-catalogo-1 Running 
+ Container streamhub-distribuidos-auth-1 Running 
+ Container streamhub-distribuidos-worker-1 Running 
+ Container streamhub-distribuidos-prometheus-1 Running 
+ Container streamhub-distribuidos-streaming-1 Running 
+ Container streamhub-distribuidos-streaming-2 Running 
+ Container streamhub-distribuidos-streaming-3 Running 
+ Container streamhub-distribuidos-gateway-1 Running 
+ Container streamhub-distribuidos-redis-1 Running 
+ Container streamhub-distribuidos-grafana-1 Running 
+ Container streamhub-distribuidos-rabbitmq-1 Running 
+ Container streamhub-distribuidos-postgres-1 Running 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-rabbitmq-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-rabbitmq-1 Waiting 
+ Container streamhub-distribuidos-postgres-1 Waiting 
+ Container streamhub-distribuidos-rabbitmq-1 Healthy 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-postgres-1 Healthy 
+ Container streamhub-distribuidos-rabbitmq-1 Healthy 
+Matriz concluída.
